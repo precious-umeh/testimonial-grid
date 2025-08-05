@@ -13,8 +13,8 @@ This is a testimonial grid section.
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- [Solution URL](https://www.frontendmentor.io/solutions/testimonial-grid-8lxMsBEoVq)
+- [Live Site URL](https://precious-umeh.github.io/testimonial-grid/)
 
 ## My process
 
